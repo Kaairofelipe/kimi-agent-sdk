@@ -255,7 +255,7 @@
     "@types/node": "22.x",
     "@types/vscode": "^1.70.0",
     "@vscode/vsce": "^3.0.0",
-    "esbuild": "^0.27.1",
+    "esbuild": "^0.28.1",
     "eslint": "^9.39.1",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.48.1"
